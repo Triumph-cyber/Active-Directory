@@ -49,6 +49,7 @@ The following troubleshooting steps were performed:
 
 ```powershell
 ipconfig
+```
 
 - Verified that the user VM could successfully ping the Domain Controller but the reverse proved futile.
 
@@ -96,12 +97,14 @@ The issue was resolved by:
 
 ```powershell
 ipconfig
+```
 
 - Updating the user workstation’s DNS settings to use the Windows Server’s IP address
 - Flushing the DNS cache
 
 ```powershell
 ipconfig /flushdns
+```
 
 Once DNS queries were correctly directed to the Windows Server, the domain [triumph.com](http://triumph.com/) resolved successfully, and the user workstation was able to locate the Domain Controller and join the domain without further errors.
 
